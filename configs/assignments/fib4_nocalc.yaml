@@ -2,7 +2,7 @@ import: definition.yaml
 
 concurrency:
   task:
-    fib4-nocalc: 6
+    fib4-std: 6
   agent:
     gpt-5-mini: 6
     gemini-3.1-flash-lite: 6
@@ -24,6 +24,6 @@ assignments:
       - nemotron-3-nano-30b
       - gpt-oss-20b
     task:
-      - fib4-nocalc
+      - fib4-std
 
 output: "outputs/FIB4Bench_no_calc"

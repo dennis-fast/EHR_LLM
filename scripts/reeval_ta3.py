@@ -5,6 +5,7 @@ Reads each runs.jsonl, applies task_ta3() + compute_ta3_metrics(), and
 overwrites overall.json with fresh scores.
 """
 import json, os, re, sys, collections
+from pathlib import Path
 from typing import Optional
 
 # ---------------------------------------------------------------------------
@@ -171,9 +172,9 @@ def compute_ta3_metrics(eval_results: list, case_data_list: list) -> dict:
 # Main re-evaluation loop
 # ---------------------------------------------------------------------------
 
-PROJ = "/Users/fodepixofarfan/coding/EHR_LLM"
-DATA_FILE = os.path.join(PROJ, "data/medagentbench/test_data_ta3.json")
-OUTPUTS_DIR = os.path.join(PROJ, "outputs_TA3")
+PROJ = Path(__file__).resolve().parents[1]
+DATA_FILE = PROJ / "data/medagentbench/test_data_ta3.json"
+OUTPUTS_DIR = PROJ / "outputs_TA3"
 
 # Load ground truth indexed by id (0-based list index)
 with open(DATA_FILE) as f:

@@ -49,7 +49,7 @@ definition:
           model: anthropic/claude-haiku-4.5
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -68,7 +68,7 @@ definition:
           model: google/gemini-3.1-flash-lite-preview
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -87,7 +87,7 @@ definition:
           model: google/gemma-3-27b-it:free
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -106,7 +106,7 @@ definition:
           model: gpt-4o-mini
           temperature: 0
         headers:
-          Authorization: Bearer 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
+                        Authorization: Bearer ${OPENAI_API_KEY}
           Content-Type: application/json
         name: gpt-4o-mini
         prompter:
@@ -123,7 +123,7 @@ definition:
           model: openai/gpt-5-mini
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -142,7 +142,7 @@ definition:
           model: openai/gpt-oss-120b:free
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -161,7 +161,7 @@ definition:
           model: openai/gpt-oss-20b:free
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -180,7 +180,7 @@ definition:
           model: minimax/minimax-m2.5:free
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -199,7 +199,7 @@ definition:
           model: nvidia/nemotron-3-nano-30b-a3b
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -218,7 +218,7 @@ definition:
           model: qwen/qwen3-next-80b-a3b-instruct:free
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -237,7 +237,7 @@ definition:
           model: xiaomi/mimo-v2-pro
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench
@@ -256,7 +256,7 @@ definition:
           model: z-ai/glm-5
           temperature: 0
         headers:
-          Authorization: Bearer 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
+          Authorization: Bearer ${OPENROUTER_API_KEY}
           Content-Type: application/json
           HTTP-Referer: http://localhost
           X-Title: MedAgentBench

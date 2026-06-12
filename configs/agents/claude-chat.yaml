@@ -1,9 +1,9 @@
 module: src.client.agents.HTTPAgent
 parameters:
-  url: [YOUR VERTEX AI ENDPOINT HERE] # such as https://us-east5-aiplatform.googleapis.com/v1/projects/gcp-stanford-mlgroup/locations/us-east5/publishers/anthropic/models/claude-3-5-sonnet-v2:rawPredict
+  url: ${VERTEX_CLAUDE_ENDPOINT}
   headers:
     Content-Type: application/json
-    Authorization: Bearer [YOUR VERTEX AI TOKEN HERE]
+    Authorization: Bearer ${VERTEX_AI_TOKEN}
   body:
     anthropic_version: vertex-2023-10-16
     temperature: 0

@@ -1,9 +1,9 @@
 module: src.client.agents.HTTPAgent
 parameters:
-  url: [YOUR VERTEX AI ENDPOINT HERE] # such as https://us-central1-aiplatform.googleapis.com/v1beta1/projects/gcp-stanford-mlgroup/locations/us-central1/endpoints/openapi/chat/completions
+  url: ${VERTEX_GEMINI_ENDPOINT}
   headers:
     Content-Type: application/json
-    Authorization: Bearer [YOUR VERTEX AI TOKEN HERE]
+    Authorization: Bearer ${VERTEX_AI_TOKEN}
   body:
     temperature: 0
     max_tokens: 2048

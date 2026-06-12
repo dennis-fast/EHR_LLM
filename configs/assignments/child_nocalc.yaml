@@ -2,7 +2,7 @@ import: definition.yaml
 
 concurrency:
   task:
-    child-pugh-nocalc: 6
+    child-pugh-std: 6
   agent:
     gpt-5-mini: 6
     gemini-3.1-flash-lite: 6
@@ -24,6 +24,6 @@ assignments:
       - nemotron-3-nano-30b
       - gpt-oss-20b
     task:
-      - child-pugh-nocalc
+      - child-pugh-std
 
 output: "outputs/ChildPughBench_no_calc"
